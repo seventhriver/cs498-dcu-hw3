@@ -1,0 +1,6 @@
+# python environment files
+.venv
+__pycache__
+
+# dataset
+*.csv
